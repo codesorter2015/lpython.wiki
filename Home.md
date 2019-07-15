@@ -1,0 +1,3 @@
+- Automation
+- AI
+- Building applications and websites like instagram and dropbox
